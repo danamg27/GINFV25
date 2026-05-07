@@ -1,0 +1,82 @@
+/* General page styling */
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* Title */
+h1 {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Card styling */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    border: none;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+}
+
+.btn-purple {
+    background-color: #6f42c1; /* Bootstrap purple */
+    color: white;
+    border: none;
+}
+
+.btn-purple:hover {
+    background-color: #5a32a3;
+    color: white;
+}   
+
+/* Hover effect for cards */
+.card:hover {
+    transform: translateY(-3px);
+    transition: 0.2s ease;
+}
+
+/* Form inputs */
+input {
+    border-radius: 8px !important;
+}
+
+/* Section titles (months) */
+h3 {
+    font-weight: 600;
+    color: #444;
+}
+
+/* Participant list */
+ul {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+li {
+    font-size: 14px;
+}
+
+/* Join form spacing */
+#events input {
+    margin-bottom: 5px;
+}
+
+/* Role toggle button */
+#roleToggle {
+    float: right;
+}
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+}
