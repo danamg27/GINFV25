@@ -12,9 +12,9 @@ System Requirements
 * Modern web browser Chrome, Firefox, Edge
 * Operating System: Windows / macOS / Linux
 
-Installation \& Local Setup
+Installation 
 
 Clone the repository
-git clone <>
+git clone https://github.com/danamg27/GINFV25/
 cd ESN\_event\_manager
 
